@@ -388,10 +388,27 @@ a:focus-visible {
     border-color: #d1d5db;
     box-shadow: none;
     backdrop-filter: none;
+    padding: 14px;
   }
 
   a {
     text-decoration: none;
+  }
+
+  .section + .section {
+    margin-top: 12px;
+  }
+
+  .section__title {
+    margin-bottom: 12px;
+  }
+
+  .prose {
+    font-size: 13px;
+  }
+
+  .bullets {
+    gap: 6px;
   }
 
   .sidebar {
