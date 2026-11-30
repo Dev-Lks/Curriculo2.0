@@ -1,2 +1,3 @@
-# Curriculo2.0
-# Curriculo2.0
+# Currículo 2.0
+
+Versão estática do currículo pessoal em HTML e CSS puros.
